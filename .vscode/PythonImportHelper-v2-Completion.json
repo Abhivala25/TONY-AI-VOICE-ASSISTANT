@@ -666,11 +666,11 @@
         "documentation": {}
     },
     {
-        "label": "API_KEY",
+        "label": "OPENAI_API_KEY",
         "kind": 5,
         "importPath": "engine.perplexity_api",
         "description": "engine.perplexity_api",
-        "peekOfCode": "API_KEY = \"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\"  # your real key\ndef get_perplexity_response(prompt):\n    url = \"https://api.perplexity.ai/chat/completions\"\n    headers = {\n        \"Authorization\": f\"Bearer {API_KEY}\",\n        \"Content-Type\": \"application/json\"\n    }\n    data = {\n        \"model\": \"sonar-pro\",\n        \"messages\": [",
+        "peekOfCode": "OPENAI_API_KEY = os.getenv(\"OPENAI_API_KEY\")\ndef get_perplexity_response(prompt):\n    url = \"https://api.perplexity.ai/chat/completions\"\n    headers = {\n        \"Authorization\": f\"Bearer {API_KEY}\",\n        \"Content-Type\": \"application/json\"\n    }\n    data = {\n        \"model\": \"sonar-pro\",\n        \"messages\": [",
         "detail": "engine.perplexity_api",
         "documentation": {}
     },
